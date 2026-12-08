@@ -28,6 +28,7 @@ nmap -sC -sV -oN scan.txt <TARGET_IP>
 **Finding:** 
 
 ![Step 1 - nmap scan]
+
 <img width="746" height="476" alt="image" src="https://github.com/user-attachments/assets/05b49d1c-6dd7-42e1-b9cd-2a78e63b8367" />
 
 
